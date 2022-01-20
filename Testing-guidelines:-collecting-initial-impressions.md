@@ -26,7 +26,7 @@ Describe your setup:
 Please answer the following questions:
 
 * What book are you reading?
-* Were you able to move from page to page in the book? 
+* Were you able to move to the next chapter (without opening the table of contents)? 
 * Were you able to open the table of contents and select a chapter?
 * Could you find the help link?
 * If this book is "Action for Heroes" or chapters 1 & 2 of "Moby Dick": could you play and pause audio narration?
