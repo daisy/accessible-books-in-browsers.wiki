@@ -34,3 +34,7 @@ Please answer the following questions:
 * Do you have any other comments? Please include a link if your comment is about a specific page. 
 
 You may submit feedback by [email](mailto:marisa.demeglio@gmail.com?subject=Accessible%20books%20in%20browsers%20feedback)
+
+# Feedback received
+
+* [Windows 11, NVDA](https://github.com/daisy/accessible-books-in-browsers/wiki/Testing:-initial-impressions,-feedback)
