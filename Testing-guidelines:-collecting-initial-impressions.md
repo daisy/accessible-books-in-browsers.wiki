@@ -7,6 +7,12 @@ The purpose of this phase of testing is to gather initial impressions about usab
 * [Action for Heroes](https://daisy.github.io/accessible-books-in-browsers/demos/action-for-heroes/)
 * [Moby Dick](https://daisy.github.io/accessible-books-in-browsers/demos/moby-dick/)
 
+## Samples from Bangladesh
+* [আমার বাংলা বই পঞ্চম শ্রেণি](https://daisy.github.io/accessible-books-in-browsers/demos/AmarBangla/)
+* [Bangladesg](https://daisy.github.io/accessible-books-in-browsers/demos/BishwoporichoyBangla)
+* [Current Situation Of SRHR Of Persons With Disabilities In Bangladesh In The Context Of SDGs And UNCRPD](https://daisy.github.io/accessible-books-in-browsers/demos/CurrentSituation)
+* [English For Today Classes 9-10](https://daisy.github.io/accessible-books-in-browsers/demos/EnglishForToday)
+
 # Steps
 
 * Open each link in your browser on your desktop computer (_note: for now, don't use your phone -- mobile testing will be done later_)
