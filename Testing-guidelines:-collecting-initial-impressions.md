@@ -35,7 +35,7 @@ Please answer the following questions:
 * Were you able to move to the next chapter (without opening the table of contents)? 
 * Were you able to open the table of contents and select a chapter?
 * Could you find the help link?
-* If this book is "Action for Heroes" or chapters 1 & 2 of "Moby Dick": could you play and pause audio narration?
+* Could you play and pause audio narration? _Note: most books have this feature throughout, except for Moby Dick, which has it for only chapters 1 & 2_
 * If applicable, could you adjust settings like size and audio playback rate?
 * Do you have any other comments? Please include a link if your comment is about a specific page. 
 
