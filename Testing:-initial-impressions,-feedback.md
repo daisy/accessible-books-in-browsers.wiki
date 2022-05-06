@@ -1,4 +1,4 @@
-# Windows 11, NVDA
+## Windows 11, NVDA
 
 20 Jan 2022
 
@@ -22,3 +22,18 @@ Moby Dick in Firefox
 * If applicable, could you adjust settings like size and audio playback rate? Yes
  
 In both browsers, I was able to navigate to next and previous phrase in audio both through onscreen buttons and keyboard shortcut.
+
+## Windows 10, NVDA (latest)
+
+28 Feb 2022
+
+Chrome browser
+
+Using shortcuts for navigation is not comfortable, for example: Ctrl+alt+t for table.
+
+Other shortcuts listed as uncomfortable were:
+* `Ctrl + Alt + T` (show TOC)
+* `Ctrl + Alt + G` (go to page)
+* `Ctrl + Alt + S` (search)
+* `Ctrl + Alt + Shift + Right arrow` (next phrase)
+* `Ctrl + Alt + Shift + Left arrow` (prev phrase)
