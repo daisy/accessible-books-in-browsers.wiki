@@ -1,6 +1,6 @@
 # Overview
 
-These guidelines are for testers to evaluate the usability and accessibility of the "web books" converted by this project.
+These guidelines are for testers to evaluate the usability and accessibility of the content converted by this project.
 
 # Material
 _Updated 17 June 2022_
