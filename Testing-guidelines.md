@@ -1,6 +1,6 @@
 # Overview
 
-The purpose of this phase of testing is to gather initial impressions about usability and accessibility.
+These guidelines are for testers to evaluate the usability and accessibility of the "web books" converted by this project.
 
 # Material
 _Updated 17 June 2022_
@@ -44,6 +44,11 @@ You may submit feedback by [email](mailto:marisa.demeglio@gmail.com?subject=Acce
 
 ## v0.1 (June 2022)
 
-## Initial prototype (Jan 2022)
+(Source)[https://github.com/daisy/accessible-books-in-browsers/releases/tag/v0.1]
+
+## Initial prototype (Feb 2022)
+
+(Source)[https://github.com/daisy/accessible-books-in-browsers/releases/tag/initial-prototype]
+
 * [Windows 11, NVDA](https://github.com/daisy/accessible-books-in-browsers/wiki/Testing:-initial-impressions,-feedback#windows-11-nvda)
 * [Windows 10, NVDA](https://github.com/daisy/accessible-books-in-browsers/wiki/Testing:-initial-impressions,-feedback#windows-10-nvda-latest)
