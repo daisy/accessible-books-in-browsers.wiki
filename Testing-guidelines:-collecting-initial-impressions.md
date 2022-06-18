@@ -43,5 +43,5 @@ You may submit feedback by [email](mailto:marisa.demeglio@gmail.com?subject=Acce
 
 # Feedback received
 
-* [Windows 11, NVDA](https://github.com/daisy/accessible-books-in-browsers/wiki/Testing:-initial-impressions,-feedback)
+* [Windows 11, NVDA](https://github.com/daisy/accessible-books-in-browsers/wiki/Testing:-initial-impressions,-feedback#windows-11-nvda)
 * [Windows 10, NVDA](https://github.com/daisy/accessible-books-in-browsers/wiki/Testing:-initial-impressions,-feedback#windows-10-nvda-latest)
