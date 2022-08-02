@@ -14,7 +14,7 @@ _Updated 17 June 2022_
 
 # Steps
 
-* Open each link in your browser on your desktop computer (_note: for now, don't use your phone -- mobile testing will be done later_)
+* Open each link in your device's browser
 * Navigate around the book using the links and controls available on any of the book's pages
 * Answer the questions below
 
