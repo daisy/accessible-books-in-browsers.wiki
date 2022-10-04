@@ -13,5 +13,5 @@ TBD
 
 ### Reports
 
-* [Windows 11, NVDA](https://github.com/daisy/accessible-books-in-browsers/wiki/Testing:-initial-impressions,-feedback#windows-11-nvda)
-* [Windows 10, NVDA](https://github.com/daisy/accessible-books-in-browsers/wiki/Testing:-initial-impressions,-feedback#windows-10-nvda-latest)
+* [Windows 11, NVDA](https://github.com/daisy/accessible-books-in-browsers/wiki/User-report:-prototype,-win11,-nvda,-firefox,-chrome)
+* [Windows 10, NVDA](https://github.com/daisy/accessible-books-in-browsers/wiki/User-report:-prototype,-win10,-nvda,-chrome)
