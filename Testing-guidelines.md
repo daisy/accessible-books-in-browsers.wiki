@@ -8,7 +8,7 @@ _Updated 17 June 2022_
 * [Action for Heroes](https://daisy.github.io/accessible-books-in-browsers/demos/action-for-heroes/)
 * [Moby Dick](https://daisy.github.io/accessible-books-in-browsers/demos/moby-dick/)
 * [আমার বাংলা বই পঞ্চম শ্রেণি](https://daisy.github.io/accessible-books-in-browsers/demos/AmarBanglaEPUB)
-* [Bangladesg](https://daisy.github.io/accessible-books-in-browsers/demos/BishwoporichoyBanglaEPUB)
+* [Bangladesg](https://daisy.github.io/accessible-books-in-browsers/demos/BangladeshBishwoporichoyEPUB)
 * [Current Situation Of SRHR Of Persons With Disabilities In Bangladesh In The Context Of SDGs And UNCRPD](https://daisy.github.io/accessible-books-in-browsers/demos/CurrentSituationEPUB)
 * [English For Today Classes 9-10](https://daisy.github.io/accessible-books-in-browsers/demos/EnglishForTodayEPUB)
 
