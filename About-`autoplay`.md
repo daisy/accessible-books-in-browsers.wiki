@@ -24,8 +24,11 @@ The server is configured to serve the page with autoplay permissions. This [_hea
 | Browser | Version | Autoplay |
 |---------|---------|----------|
 | Chrome | [128](https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_28.html) | No | 
-| Chrome with [sound=allowed](chrome://settings/content/siteDetails?site=https%3A%2F%2Fincandescent-naiad-5ad8e1.netlify.app) | [128](https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_28.html) for this site | Yes |
+| Chrome with sound=allowed [1] for this site | [128](https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_28.html) | Yes |
 | Firefox | [129](https://www.mozilla.org/en-US/firefox/129.0.2/releasenotes/) | Reports that autoplay is restricted <br> "```Autoplay is only allowed when approved by the user, the site is activated by the user, or media is muted.```"
+
+1. Paste this URL to go to the site's settings, Github won't allow it as a link.  
+```chrome://settings/content/siteDetails?site=https%3A%2F%2Fincandescent-naiad-5ad8e1.netlify.app)```
 
 #### With no permissions policy
 
@@ -36,6 +39,7 @@ No `_headers` file was uploaded to the server so no permissions policies are bei
 | Browser | Version | Autoplay |
 |---------|---------|----------|
 | Chrome | [128](https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_28.html) | No | 
-| Chrome with [sound=allowed](chrome://settings/content/siteDetails?site=https%3A%2F%2Funique-pie-e76531.netlify.app) for this site | Yes |
+| Chrome with sound=allowed[2] for this site | [128](https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_28.html) | Yes |
 | Firefox | [129](https://www.mozilla.org/en-US/firefox/129.0.2/releasenotes/) | Reports that autoplay is restricted <br> "```Autoplay is only allowed when approved by the user, the site is activated by the user, or media is muted.```"
 
+2. ```chrome://settings/content/siteDetails?site=https%3A%2F%2Funique-pie-e76531.netlify.app```
