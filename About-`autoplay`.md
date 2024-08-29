@@ -43,3 +43,11 @@ No `_headers` file was uploaded to the server so no permissions policies are bei
 | Firefox | [129](https://www.mozilla.org/en-US/firefox/129.0.2/releasenotes/) | Reports that autoplay is restricted <br> "```Autoplay is only allowed when approved by the user, the site is activated by the user, or media is muted.```"
 
 2. ```chrome://settings/content/siteDetails?site=https%3A%2F%2Funique-pie-e76531.netlify.app```
+
+### Setting dynamically
+
+`autoplay` can be set dynamically after the page loads, as shown here: [grand raindrop](https://grand-raindrop-d1a27d.netlify.app/). 
+
+The page will start audio playback automatically if the user has changed their site settings to allow it via `chrome://settings/content/siteDetails?site=https%3A%2F%2Fgrand-raindrop-d1a27d.netlify.app`. 
+
+The above site does not use any custom headers on the server because, as shown above, those don't seem to have an impact. 
